@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Contact Alumni Network Portal - Get in touch with our team. We're here to help with any questions about our alumni network platform.">
+    <meta name="keywords" content="Contact, Alumni Network, Support, Help, Get in Touch, Email, Phone">
+    <meta name="author" content="Chada Srija">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Contact Us | Alumni Network Portal">
+    <meta property="og:description" content="Reach out to the Alumni Network Portal team. We're ready to assist with your inquiries.">
+    <meta property="og:type" content="website">
+    <title>Contact Us | Alumni Network Portal</title>
+
+    <meta name="twitter:card" content="summary">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Poppins + Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Tailwind CDN (utility demo) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Contact Page Specific Styles */
+        .contact-hero {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 50%, #0047ab 100%);
+            color: white;
+            padding: 120px 20px 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 70px;
+        }
+
+        .contact-hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: move 20s linear infinite;
+            top: -50%;
+            left: -50%;
+        }
+
+        .contact-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .contact-hero p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        @keyframes move {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        /* Contact Stats */
+        .contact-stats {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .contact-stat {
+            text-align: center;
+        }
+
+        .contact-stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            display: block;
+        }
+
+        .contact-stat-label {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* Contact Form Section */
+        .contact-form-section {
+            background: white;
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            margin-top: -60px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .form-group-modern {
+            margin-bottom: 25px;
+        }
+
+        .form-label-modern {
+            font-weight: 700;
+            color: #212529;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .form-label-modern i {
+            color: #0d6efd;
+            font-size: 1.1rem;
+        }
+
+        .form-control-modern {
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            padding: 14px 18px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+        }
+
+        .form-control-modern:focus {
+            border-color: #0d6efd;
+            background: white;
+            box-shadow: 0 0 0 0.3rem rgba(13, 110, 253, 0.15);
+            outline: none;
+        }
+
+        .form-control-modern.is-invalid {
+            border-color: #dc3545;
+            background: #fff5f5;
+        }
+
+        .form-control-modern::placeholder {
+            color: #999;
+        }
+
+        textarea.form-control-modern {
+            resize: vertical;
+            min-height: 150px;
+            font-family: inherit;
+        }
+
+        .form-hint {
+            font-size: 0.85rem;
+            color: #999;
+            margin-top: 6px;
+        }
+
+        .btn-submit-modern {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+            border: none;
+            padding: 16px 45px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            color: white;
+            width: 100%;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+        }
+
+        .btn-submit-modern:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(13, 110, 253, 0.5);
+            background: linear-gradient(135deg, #0a58ca 0%, #0047ab 100%);
+        }
+
+        .btn-submit-modern:active {
+            transform: translateY(-1px);
+        }
+
+        /* Contact Info Cards */
+        .contact-info-modern {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+            height: 100%;
+            border-top: 4px solid transparent;
+        }
+
+        .contact-info-modern:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            border-top-color: #0d6efd;
+        }
+
+        .contact-info-modern i {
+            font-size: 3rem;
+            color: #0d6efd;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .contact-info-modern h5 {
+            font-weight: 700;
+            color: #212529;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+
+        .contact-info-modern p {
+            color: #666;
+            margin: 0;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .contact-info-modern a {
+            color: #0d6efd;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .contact-info-modern a:hover {
+            color: #0a58ca;
+            text-decoration: underline;
+        }
+
+        /* Map Section */
+        .map-wrapper {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            height: 500px;
+            margin-top: 40px;
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Response Time Badge */
+        .response-badge {
+            display: inline-block;
+            background: #d4f4dd;
+            color: #0d6efd;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .response-badge i {
+            margin-right: 8px;
+            color: #198754;
+        }
+
+        /* Instructions Box */
+        .instructions-box {
+            background: linear-gradient(135deg, #e7f3ff 0%, #f0f8ff 100%);
+            border-left: 5px solid #0d6efd;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .instructions-box h6 {
+            color: #0d6efd;
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .instructions-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .instructions-box li {
+            color: #555;
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .instructions-box li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            background: #f8f9fa;
+            padding: 60px 20px;
+            margin-top: 60px;
+        }
+
+        .faq-item {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transform: translateX(5px);
+        }
+
+        .faq-item h6 {
+            color: #212529;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq-item h6 i {
+            color: #0d6efd;
+        }
+
+        .faq-item p {
+            color: #666;
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        /* Success Message */
+        .success-message-custom {
+            background: linear-gradient(135deg, #d4f4dd 0%, #c8e6d7 100%);
+            border-left: 5px solid #198754;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .success-message-custom.show {
+            display: block;
+            animation: slideInUp 0.5s ease;
+        }
+
+        .success-message-custom i {
+            color: #198754;
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .success-message-custom p {
+            margin: 0;
+            color: #155724;
+            font-weight: 600;
+        }
+
+        /* Social Links */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+            color: white;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(13, 110, 253, 0.4);
+            background: linear-gradient(135deg, #0a58ca 0%, #0047ab 100%);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .contact-form-section {
+                padding: 30px 20px;
+                margin-top: -40px;
+            }
+
+            .contact-stats {
+                gap: 20px;
+            }
+
+            .map-wrapper {
+                height: 300px;
+            }
+
+            .btn-submit-modern {
+                padding: 14px 30px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" aria-label="Alumni Portal Home">
+                <i class="fas fa-graduation-cap"></i> Alumni Portal
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- Desktop-only nav (always visible on large screens) -->
+            <div class="d-none d-lg-flex ms-auto">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="navbar-spacing"></div>
+    <!-- Navbar End -->
+
+<!-- Contact Hero Section -->
+<section class="contact-hero">
+    <div class="container">
+        <h1>Get in Touch</h1>
+        <p>Have a question or feedback? We'd love to hear from you. Our team is here to help and will respond as soon as possible.</p>
+        
+        <div class="contact-stats">
+            <div class="contact-stat">
+                <span class="contact-stat-number">24/7</span>
+                <span class="contact-stat-label">Available Support</span>
+            </div>
+            <div class="contact-stat">
+                <span class="contact-stat-number">2</span>
+                <span class="contact-stat-label">Hour Response Time</span>
+            </div>
+            <div class="contact-stat">
+                <span class="contact-stat-number">1000+</span>
+                <span class="contact-stat-label">Satisfied Users</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="container" style="padding: 0 20px;">
+    <div class="contact-form-section">
+        <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-lg-6">
+                <div class="scroll-animate">
+                    <div class="response-badge">
+                        <i class="fas fa-check-circle"></i>
+                        Typically replies in 2 hours
+                    </div>
+
+                    <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 10px; color: #212529;">
+                        Send us a Message
+                    </h2>
+                    <p style="color: #666; margin-bottom: 30px; line-height: 1.8;">
+                        Fill out the form below and our team will get back to you as soon as possible. We value your feedback!
+                    </p>
+
+                    <form id="contactForm" method="POST" novalidate>
+                        <div class="form-group-modern">
+                            <label class="form-label-modern">
+                                <i class="fas fa-user"></i>Full Name <span style="color: #dc3545;">*</span>
+                            </label>
+                            <input type="text" class="form-control-modern" id="fullName" name="fullName" placeholder="John Doe" required aria-required="true">
+                            <div class="form-hint">Enter your complete name</div>
+                        </div>
+
+                        <div class="form-group-modern">
+                            <label class="form-label-modern">
+                                <i class="fas fa-envelope"></i>Email Address <span style="color: #dc3545;">*</span>
+                            </label>
+                            <input type="email" class="form-control-modern" id="email" name="email" placeholder="john@example.com" required aria-required="true">
+                            <div class="form-hint">We'll never share your email</div>
+                        </div>
+
+                        <div class="form-group-modern">
+                            <label class="form-label-modern">
+                                <i class="fas fa-phone"></i>Phone Number
+                            </label>
+                            <input type="tel" class="form-control-modern" id="phone" name="phone" placeholder="+91 98765 43210">
+                            <div class="form-hint">Optional - for faster communication</div>
+                        </div>
+
+                        <div class="form-group-modern">
+                            <label class="form-label-modern">
+                                <i class="fas fa-tag"></i>Subject <span style="color: #dc3545;">*</span>
+                            </label>
+                            <input type="text" class="form-control-modern" id="subject" name="subject" placeholder="How can we help?" required aria-required="true">
+                        </div>
+
+                        <div class="form-group-modern">
+                            <label class="form-label-modern">
+                                <i class="fas fa-comment"></i>Message <span style="color: #dc3545;">*</span>
+                            </label>
+                            <textarea class="form-control-modern" id="message" name="message" placeholder="Tell us more about your inquiry..." required aria-required="true"></textarea>
+                            <div class="form-hint">Minimum 10 characters</div>
+                        </div>
+
+                        <button type="submit" class="btn-submit-modern">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+
+                        <div class="success-message-custom" id="successMessage">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Thank you! Your message has been sent successfully. We'll get back to you shortly.</p>
+                        </div>
+                    </form>
+
+                    <!-- Tips box removed as requested -->
+                </div>
+            </div>
+
+            <!-- Contact Info & Map -->
+            <div class="col-lg-6">
+                <div class="scroll-animate">
+                    <!-- Contact Information Cards -->
+                    <div class="row g-3" style="margin-bottom: 30px;">
+                        <div class="col-sm-6">
+                            <div class="contact-info-modern">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <h5>Location</h5>
+                                <p>Hyderabad<br>Telangana, India</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="contact-info-modern">
+                                <i class="fas fa-phone"></i>
+                                <h5>Phone</h5>
+                                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="contact-info-modern">
+                                <i class="fas fa-envelope"></i>
+                                <h5>Email</h5>
+                                <p><a href="mailto:alumni@portal.com">alumni@portal.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="contact-info-modern">
+                                <i class="fas fa-clock"></i>
+                                <h5>Hours</h5>
+                                <p>Mon-Fri: 9 AM - 6 PM<br>Sat: 10 AM - 4 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.5657906984443!2d78.47427627520323!3d17.360892683723433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93ce433f373b%3A0x9c76e8e49a25bc3!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1703868000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Alumni Portal Location"></iframe>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div style="text-align: center; margin-top: 40px;">
+                        <h6 style="color: #212529; font-weight: 700; margin-bottom: 20px;">Follow Us</h6>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white" style="margin-top: 60px;">
+    <div class="footer-content">
+        <div>
+            <h6 style="color: #0d6efd; margin-bottom: 10px; font-weight: 700;">Alumni Portal</h6>
+            <p style="margin: 0; opacity: 0.8; font-size: 0.9rem;">Building lifelong connections beyond graduation</p>
+        </div>
+
+        <div>
+            <h6 style="color: #0d6efd; margin-bottom: 10px; font-weight: 700;">Follow Us</h6>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook" style="color: #0d6efd; text-decoration: none; margin-right: 15px;"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter" style="color: #0d6efd; text-decoration: none; margin-right: 15px;"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn" style="color: #0d6efd; text-decoration: none; margin-right: 15px;"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram" style="color: #0d6efd; text-decoration: none;"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+    <hr style="border-color: rgba(255,255,255,0.1); margin: 20px 0;">
+    <p class="text-center mb-0" style="padding: 0 20px; font-size: 0.9rem;">&copy; 2025 Alumni Network Portal | Designed by Chada Srija | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+
+<script>
+    // Enhanced form handling
+    document.addEventListener('DOMContentLoaded', function() {
+        const contactForm = document.getElementById('contactForm');
+        
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                if (validateContactForm()) {
+                    // Show success message
+                    const successMsg = document.getElementById('successMessage');
+                    successMsg.classList.add('show');
+                    
+                    // Reset form
+                    contactForm.reset();
+                    document.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
+                    
+                    // Hide success message after 5 seconds
+                    setTimeout(() => {
+                        successMsg.classList.remove('show');
+                    }, 5000);
+                }
+            });
+        }
+        
+        // Clear error on focus
+        document.querySelectorAll('.form-control-modern').forEach(input => {
+            input.addEventListener('focus', function() {
+                this.classList.remove('is-invalid');
+                const errorMsg = this.parentElement.querySelector('.error-message');
+                if (errorMsg) {
+                    errorMsg.remove();
+                }
+            });
+        });
+    });
+</script>
+
+</body>
+</html>

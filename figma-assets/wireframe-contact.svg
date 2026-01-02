@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <style> .box{fill:none;stroke:#333;stroke-width:2;stroke-dasharray:4 4} .label{font:16px Arial;fill:#333} .title{font:20px Arial; font-weight:700}</style>
+  <rect x="20" y="20" width="1160" height="80" class="box"/>
+  <text x="40" y="55" class="title">Header / Navigation</text>
+
+  <rect x="20" y="120" width="560" height="560" class="box"/>
+  <text x="40" y="155" class="title">Contact Form</text>
+  <rect x="600" y="120" width="580" height="320" class="box"/>
+  <text x="620" y="155" class="label">Map / Location</text>
+  <rect x="600" y="460" width="580" height="220" class="box"/>
+  <text x="620" y="495" class="label">Support info / Social links</text>
+
+  <rect x="20" y="700" width="1160" height="80" class="box"/>
+  <text x="40" y="735" class="label">Footer</text>
+</svg>

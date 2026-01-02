@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <style> .box{fill:none;stroke:#333;stroke-width:2;stroke-dasharray:4 4} .label{font:16px Arial;fill:#333} .title{font:20px Arial; font-weight:700}</style>
+  <rect x="20" y="20" width="1160" height="80" class="box"/>
+  <text x="40" y="55" class="title">Header / Navigation</text>
+
+  <rect x="20" y="120" width="1160" height="180" class="box"/>
+  <text x="40" y="155" class="title">About Hero (mission/vision)</text>
+
+  <rect x="20" y="320" width="760" height="200" class="box"/>
+  <text x="40" y="350" class="title">Our Story / Team</text>
+  <rect x="800" y="320" width="380" height="200" class="box"/>
+  <text x="820" y="350" class="label">Side media / video</text>
+
+  <rect x="20" y="540" width="1160" height="180" class="box"/>
+  <text x="40" y="575" class="title">Timeline / Milestones</text>
+
+  <rect x="20" y="740" width="1160" height="20" class="box"/>
+  <text x="40" y="755" class="label">Footer</text>
+</svg>

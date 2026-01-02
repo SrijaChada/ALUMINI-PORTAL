@@ -1,0 +1,29 @@
+# Node modules (if using Node.js)
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build and temp files
+dist/
+build/
+*.tmp
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# Figma temp files
+*.fig
+
+# Backup files
+*.bak
+
+# Asset cache
+assets/cache/
+
+# Other temp or sensitive files
